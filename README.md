@@ -5,15 +5,19 @@ CyberSlash est un jeu vidéo réalisé en équipe au **Cégep de Rosemont** avec
 - **La Vengeance (2D)** — Traverse une ville cyberpunk, saute de plateforme en plateforme, affronte les ennemis et résous les énigmes pour briser la simulation.
 - **L’Évasion (3D)** — Traverse le Labyrinthe, la Chapelle et le Port. Les objectifs vont de la collecte de clés au combat contre un boss et à la fuite en bateau.
 
-[Site du jeu](https://cyberslash-lyart.vercel.app/) · [Télécharger la version jouable](https://github.com/WilkinsGBE/jeux3D/releases/tag/v1.0-build) · [Dépôt d’origine de l’équipe](https://github.com/WilkinsGBE/jeux3D)
+[Site du jeu](https://cyberslash-lyart.vercel.app/) · [Télécharger la version jouable](https://github.com/do24h/CyberSlash/releases/download/v1.0-build/PROJET-FINAL_3D.zip) · [Dépôt d’origine de l’équipe](https://github.com/WilkinsGBE/jeux3D)
 
 ## La Vengeance — Jeu 2D
 
 Kaito doit progresser dans une ville cyberpunk pour sortir de la simulation. Le mode 2D associe sauts de précision, combats, pièges et énigmes. Le joueur surveille sa santé, récupère des objets et accumule des points au fil des niveaux.
 
-Le menu **Monde 2D** propose trois niveaux. **Résidence** ouvre le parcours, **Les Toits** fait traverser les plateformes de la ville et **L’Église** mène aux énigmes et aux ennemis de la simulation.
+Le menu **Monde 2D** propose trois niveaux.
 
-Pour jouer à cette partie, lancer la [version publiée par l’équipe](https://github.com/WilkinsGBE/jeux3D/releases/tag/v1.0-build), choisir **Jouer 2D**, saisir un surnom, puis sélectionner un niveau. La scène par défaut de la branche `main` ne donne pas accès à ce menu.
+1. **Résidence** — Wilkins
+2. **Les Toits** — John
+3. **L’Église** — Doha
+
+Pour jouer à cette partie, lancer la [version jouable](https://github.com/do24h/CyberSlash/releases/tag/v1.0-build), choisir **Jouer 2D**, saisir un surnom, puis sélectionner un niveau. La scène par défaut de la branche `main` ne donne pas accès à ce menu.
 
 ## Aperçus
 
@@ -25,7 +29,7 @@ Pour jouer à cette partie, lancer la [version publiée par l’équipe](https:/
 
 ## Jouer à la version publiée
 
-1. Sur la [page de la release](https://github.com/WilkinsGBE/jeux3D/releases/tag/v1.0-build), télécharger **PROJET-FINAL_3D.zip** (414 Mo).
+1. Télécharger [**PROJET-FINAL_3D.zip** (414 Mo)](https://github.com/do24h/CyberSlash/releases/download/v1.0-build/PROJET-FINAL_3D.zip).
 2. Extraire l’archive au complet.
 3. Sous **Windows**, ouvrir `VersionWindows/CyberSlash3D.exe`. Garder l’exécutable et ses dossiers de données ensemble. Sous **macOS**, ouvrir `VersionMac.app`.
 4. Dans le menu, choisir **Jouer 2D** ou **Jouer 3D**, puis sélectionner un niveau.
@@ -72,7 +76,7 @@ cd CyberSlash
 4. Cliquer sur **Build** ou **Build and Run** et sélectionner un dossier de sortie hors de `Assets`, par exemple `Builds/Windows`.
 5. Sous Windows, ouvrir le fichier `.exe` depuis le dossier de sortie. Pour partager le build, compresser le dossier complet afin d’inclure les données et bibliothèques Unity. Sous macOS, partager le paquet `.app`.
 
-La [release de l’équipe](https://github.com/WilkinsGBE/jeux3D/releases/tag/v1.0-build) contient le menu des deux modes. La branche `main` de ce dépôt utilise sa propre liste de scènes et ne permet pas, avec les réglages actuels, de reproduire à elle seule le build complet de la release. La [documentation Unity sur les profils de build](https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html) détaille la sélection des scènes et des plateformes.
+La [version jouable](https://github.com/do24h/CyberSlash/releases/tag/v1.0-build) contient le menu des deux modes. La branche `main` de ce dépôt utilise sa propre liste de scènes et ne permet pas, avec les réglages actuels, de reproduire à elle seule le build complet de la release. La [documentation Unity sur les profils de build](https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html) détaille la sélection des scènes et des plateformes.
 
 ## Structure et technologies
 
@@ -83,4 +87,12 @@ La [release de l’équipe](https://github.com/WilkinsGBE/jeux3D/releases/tag/v1
 | [CyberSlash3D/ProjectSettings](CyberSlash3D/ProjectSettings) | Version de l’éditeur, réglages du projet et liste des scènes de build |
 | [captures](captures) | Captures de la version jouable |
 
-**Équipe** — Wilkins (Le Labyrinthe), John (La Chapelle) et Doha (Le Port). Le [README d’origine](README-equipe.md) et l’historique de l’équipe sont conservés.
+## Équipe
+
+| Membre | Niveau 2D | Zone 3D |
+| --- | --- | --- |
+| Wilkins | Résidence | Le Labyrinthe |
+| John | Les Toits | La Chapelle |
+| Doha | L’Église | Le Port |
+
+Le [README d’origine](README-equipe.md) est aussi disponible.
